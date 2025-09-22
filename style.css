@@ -1,0 +1,113 @@
+body {
+    /* background-color: wheat; */
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    text-align: center;
+    color: brown;
+    font-weight: 900;
+}
+
+#output {
+    width: 60%;
+    height: 10vh;
+    border: solid 2px black;
+    margin-top: 2rem;
+    display: flex;
+    justify-self: center;
+}
+
+.text {
+    height: 4rem;
+    width: 20rem;
+    border: solid 3px black;
+    display: flex;
+    justify-self: center;
+    margin-top: 1rem;
+    font-size: x-large;
+    font-weight: bold;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+.text-area {
+    display: flex;
+    justify-self: center;
+    font-size: large;
+    font-weight: bold;
+}
+
+.container {
+    margin: 160px 320px 5px 300px;
+    background-color: lightgray;
+    border: 2px solid black;
+    /* width: 100%; */
+}
+
+.row {
+    height: 60px;
+    width: 100%;
+    /* background-color: lightgray; */
+}
+
+.two,
+.three,
+.four,
+.five,
+.six {
+    margin: 10px;
+}
+
+button {
+    color: white;
+    width: 55px;
+    height: 55px;
+    border: none;
+    background-color: black;
+    font-size: 15px;
+    border-radius: 25%;
+}
+
+#Backspace {
+    width: 120px;
+    border-radius: 10px;
+}
+
+#tab {
+    width: 85px;
+    border-radius: 10px;
+}
+
+#slice {
+    width: 85px;
+    border-radius: 10px;
+}
+
+#caps {
+    width: 98px;
+    border-radius: 10px;
+}
+
+#enter {
+    width: 135px;
+    border-radius: 10px;
+}
+
+#shift {
+    width: 140px;
+    border-radius: 10px;
+    margin-left: 0.5rem;
+}
+
+/* #shift1 {
+    width: 150px;
+    border-radius: 10px;
+} */
+
+#space {
+    width: 300px;
+    border-radius: 10px;
+}
